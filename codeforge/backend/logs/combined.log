@@ -1,0 +1,311 @@
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:39:06"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:39:06"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:39:06"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:39:06"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:39:57"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:39:57"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:39:57"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:39:57"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:42:21"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:42:21"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:42:21"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:42:21"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:42:29"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:42:29"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:42:29"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:42:29"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:43:04"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:43:04"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:43:04"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:43:04"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:43:38"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:43:38"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:43:38"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:43:38"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:43:45"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:43:45"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:43:45"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:43:45"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:49:50"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:49:50"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:49:50"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:49:50"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 19:57:45"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 19:57:45"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 19:57:45"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 19:57:45"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 20:01:14"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 20:01:14"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 20:01:14"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 20:01:14"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:22:42"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:22:42"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:22:42"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:22:42"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:31:28"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:31:28"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:31:28"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:31:28"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:31:36"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:31:36"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:31:36"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:31:36"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:33:18"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:33:18"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:33:18"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:33:18"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:34:19"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:34:19"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:34:19"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:34:19"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:42:18"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:42:18"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:42:18"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:42:18"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 21:42:37"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 21:42:37"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 21:42:37"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 21:42:37"}
+{"level":"info","message":"New user registered: Abhishek_Verma (av6583433@gmail.com)","timestamp":"2026-07-04 21:52:23"}
+{"level":"info","message":"New user registered: Abhishek_Verma1 (abhi@gmail.com)","timestamp":"2026-07-04 21:54:28"}
+{"level":"info","message":"New user registered: Alok_kumar (alok123@gmail.com)","timestamp":"2026-07-04 21:57:26"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:14:35"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:14:35"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:14:35"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:14:35"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:15:23"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:15:23"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:15:23"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:15:23"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:16:07"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:16:07"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:16:07"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:16:07"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/refresh","timestamp":"2026-07-04 22:16:49"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:16:49"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:16:49"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:17:00"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:17:00"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/google","timestamp":"2026-07-04 22:17:14"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:17:33"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:17:33"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:28"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:32"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:33"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:34"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:34"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:35"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:35"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:35"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:35"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:35"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:36"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:36"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:36"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:40"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:19:47"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:20:06"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:20:15"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:20:24"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:20:32"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:20:39"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/github","timestamp":"2026-07-04 22:20:50"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:20:57"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:20:57"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:21:21"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:21:21"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:27:53"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:27:53"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/google","timestamp":"2026-07-04 22:29:00"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:31:12"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:31:12"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:31:12"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:31:12"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:31:46"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:31:46"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:31:46"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:31:46"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:32:06"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:32:06"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:32:06"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:32:06"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:32:41"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:32:41"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:32:41"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:32:41"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:33:24"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:33:24"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:33:33"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:33:33"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/google","timestamp":"2026-07-04 22:33:40"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:34:21"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:34:21"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/register","timestamp":"2026-07-04 22:35:07"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:36:28"}
+{"level":"warn","message":"Rate limit exceeded: ::1 /auth/me","timestamp":"2026-07-04 22:36:28"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:37:06"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:37:06"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:37:06"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:37:06"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:38:11"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:38:11"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:38:11"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:38:11"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:38:29"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:38:29"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:38:29"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:38:29"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:42:08"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:42:08"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:42:08"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:42:08"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 22:42:25"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 22:42:25"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 22:42:25"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 22:42:25"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:06"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:08"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:10"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:11"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:12"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:43:13"}
+{"level":"info","message":"Socket connected: 0YncK42-1yS22XyqAAAB (guest)","timestamp":"2026-07-04 22:43:44"}
+{"level":"info","message":"Socket disconnected: 0YncK42-1yS22XyqAAAB","timestamp":"2026-07-04 22:43:45"}
+{"level":"info","message":"Socket connected: oYwx6IPP1rsOM5k_AAAE (guest)","timestamp":"2026-07-04 22:43:46"}
+{"level":"info","message":"Socket disconnected: oYwx6IPP1rsOM5k_AAAE","timestamp":"2026-07-04 22:59:42"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 22:59:42"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:01:48"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:01:48"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:01:48"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:01:48"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:02:00"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:02:00"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:02:00"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:02:00"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:02:31"}
+{"level":"info","message":"Socket connected: EjywIkCC7Cqnsj-vAAAB (guest)","timestamp":"2026-07-04 23:03:25"}
+{"level":"info","message":"Socket disconnected: EjywIkCC7Cqnsj-vAAAB","timestamp":"2026-07-04 23:06:49"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:06:55"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:06:55"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:06:55"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:06:55"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:07:08"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:07:08"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:07:08"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:07:09"}
+{"level":"info","message":"Socket connected: JkgigR5y-HR5c5YtAAAB (guest)","timestamp":"2026-07-04 23:07:27"}
+{"level":"info","message":"Socket disconnected: JkgigR5y-HR5c5YtAAAB","timestamp":"2026-07-04 23:07:28"}
+{"level":"info","message":"Socket connected: zcSqncCC4jtxMjhDAAAD (guest)","timestamp":"2026-07-04 23:07:32"}
+{"level":"info","message":"Socket disconnected: zcSqncCC4jtxMjhDAAAD","timestamp":"2026-07-04 23:07:32"}
+{"level":"info","message":"Socket connected: EIEiKz6us-8KuoSWAAAF (guest)","timestamp":"2026-07-04 23:07:32"}
+{"level":"info","message":"Socket disconnected: EIEiKz6us-8KuoSWAAAF","timestamp":"2026-07-04 23:14:14"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:14:20"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:14:20"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:14:20"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:14:20"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:14:36"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:14:36"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:14:36"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:14:36"}
+{"level":"info","message":"Socket connected: xZRIFmV0DzBaoiE4AAAC (guest)","timestamp":"2026-07-04 23:14:59"}
+{"level":"info","message":"Socket disconnected: xZRIFmV0DzBaoiE4AAAC","timestamp":"2026-07-04 23:15:08"}
+{"level":"info","message":"Socket connected: spk0BlrwRCFOXj-jAAAE (guest)","timestamp":"2026-07-04 23:15:34"}
+{"level":"info","message":"Socket disconnected: spk0BlrwRCFOXj-jAAAE","timestamp":"2026-07-04 23:15:34"}
+{"level":"info","message":"Socket connected: RCVjdbTZb_EFE53MAAAG (guest)","timestamp":"2026-07-04 23:15:34"}
+{"level":"info","message":"Socket disconnected: RCVjdbTZb_EFE53MAAAG","timestamp":"2026-07-04 23:15:39"}
+{"level":"info","message":"Socket connected: bKXmkqejchJypjxAAAAJ (guest)","timestamp":"2026-07-04 23:16:32"}
+{"level":"info","message":"Socket disconnected: bKXmkqejchJypjxAAAAJ","timestamp":"2026-07-04 23:16:32"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:16:57"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:16:57"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:16:57"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:16:57"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:17:21"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:17:21"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:17:21"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:17:21"}
+{"level":"info","message":"Socket connected: 9hk0HR8bAXDRJ9TlAAAB (guest)","timestamp":"2026-07-04 23:17:41"}
+{"level":"info","message":"Socket disconnected: 9hk0HR8bAXDRJ9TlAAAB","timestamp":"2026-07-04 23:17:41"}
+{"level":"info","message":"Socket connected: SxKkuKmYvMteho-mAAAD (guest)","timestamp":"2026-07-04 23:17:41"}
+{"level":"info","message":"Socket disconnected: SxKkuKmYvMteho-mAAAD","timestamp":"2026-07-04 23:17:45"}
+{"level":"info","message":"Socket connected: NbKhqRckBRfS3_16AAAG (guest)","timestamp":"2026-07-04 23:18:05"}
+{"level":"info","message":"Socket disconnected: NbKhqRckBRfS3_16AAAG","timestamp":"2026-07-04 23:18:12"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:21:11"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:21:11"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:21:11"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:21:11"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:21:25"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:21:26"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:21:26"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:21:26"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:21:46"}
+{"level":"info","message":"Socket connected: XhTy2FHB_H1IGhY6AAAB (guest)","timestamp":"2026-07-04 23:22:16"}
+{"level":"info","message":"Socket disconnected: XhTy2FHB_H1IGhY6AAAB","timestamp":"2026-07-04 23:22:20"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:25:19"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:25:19"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:25:19"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:25:19"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:25:57"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:25:57"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:25:57"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:25:57"}
+{"level":"info","message":"Socket connected: 1j8oWuK3kAVVAULDAAAC (guest)","timestamp":"2026-07-04 23:26:15"}
+{"level":"info","message":"Socket disconnected: 1j8oWuK3kAVVAULDAAAC","timestamp":"2026-07-04 23:30:07"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:30:13"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:30:13"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:30:13"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:30:13"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:30:26"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:30:26"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:30:26"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:30:27"}
+{"level":"info","message":"Socket connected: rWT36PY3AXCqpmbYAAAB (guest)","timestamp":"2026-07-04 23:30:39"}
+{"level":"info","message":"Socket connected: qA260eYc1qNU-0nEAAAD (guest)","timestamp":"2026-07-04 23:30:42"}
+{"level":"info","message":"Socket disconnected: qA260eYc1qNU-0nEAAAD","timestamp":"2026-07-04 23:30:42"}
+{"level":"info","message":"Socket connected: QwFAn6N3IwhwawTiAAAF (guest)","timestamp":"2026-07-04 23:30:42"}
+{"level":"info","message":"Socket disconnected: rWT36PY3AXCqpmbYAAAB","timestamp":"2026-07-04 23:30:46"}
+{"level":"info","message":"Socket disconnected: QwFAn6N3IwhwawTiAAAF","timestamp":"2026-07-04 23:35:06"}
+{"level":"info","message":"Socket connected: Px9VvuOXv0u37DF9AAAH (guest)","timestamp":"2026-07-04 23:35:06"}
+{"level":"info","message":"Socket disconnected: Px9VvuOXv0u37DF9AAAH","timestamp":"2026-07-04 23:35:06"}
+{"level":"info","message":"Socket connected: Vsk6kowpoO_T4SEFAAAJ (guest)","timestamp":"2026-07-04 23:35:06"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-04 23:43:13"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-04 23:43:13"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-04 23:43:13"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-04 23:43:14"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:35"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:51"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:52"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:54"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:55"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:43:58"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:48:33"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:50:54"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-04 23:51:43"}
+{"level":"info","message":"Socket connected: C1kJlw6c7Iii_thrAAAB (guest)","timestamp":"2026-07-05 00:01:21"}
+{"level":"info","message":"Socket disconnected: C1kJlw6c7Iii_thrAAAB","timestamp":"2026-07-05 00:12:19"}
+{"level":"info","message":"Socket connected: xsbHH1p3F0W6nAEjAAAD (guest)","timestamp":"2026-07-05 00:12:33"}
+{"level":"info","message":"Socket disconnected: xsbHH1p3F0W6nAEjAAAD","timestamp":"2026-07-05 00:12:33"}
+{"level":"info","message":"Socket connected: GUviXHK-a8ac16nKAAAF (guest)","timestamp":"2026-07-05 00:12:33"}
+{"level":"info","message":"Socket disconnected: GUviXHK-a8ac16nKAAAF","timestamp":"2026-07-05 00:12:36"}
+{"level":"info","message":"Socket connected: N8ld_RcXxS4rcGxYAAAH (guest)","timestamp":"2026-07-05 00:12:49"}
+{"level":"info","message":"Socket disconnected: N8ld_RcXxS4rcGxYAAAH","timestamp":"2026-07-05 00:12:49"}
+{"level":"info","message":"Socket connected: IsskJocaeG2FGTnuAAAJ (guest)","timestamp":"2026-07-05 00:12:49"}
+{"level":"info","message":"Socket disconnected: IsskJocaeG2FGTnuAAAJ","timestamp":"2026-07-05 00:12:54"}
+{"level":"info","message":"Socket connected: VbeNARz1z051rV2gAAAM (guest)","timestamp":"2026-07-05 00:14:04"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-05 00:16:56"}
+{"level":"info","message":"Socket disconnected: VbeNARz1z051rV2gAAAM","timestamp":"2026-07-05 00:16:56"}
+{"level":"error","message":"[POST] /api/auth/refresh → 500: Updating the path 'refreshTokens' would create a conflict at 'refreshTokens'","timestamp":"2026-07-05 00:17:20"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-05 00:17:49"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-05 00:17:49"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-05 00:17:49"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-05 00:17:49"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-05 09:04:12"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-05 09:04:12"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-05 09:04:12"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-05 09:04:12"}
+{"level":"info","message":"New user registered: Alice (alice01@gmail.com)","timestamp":"2026-07-05 09:08:40"}
+{"level":"info","message":"Socket connected: mTodB8Pu1iVkUEwyAAAB (guest)","timestamp":"2026-07-05 09:09:09"}
+{"level":"info","message":"Socket disconnected: mTodB8Pu1iVkUEwyAAAB","timestamp":"2026-07-05 09:10:55"}
+{"level":"warn","message":"⚠️  REDIS_URL not set — using in-memory cache fallback","timestamp":"2026-07-05 09:11:09"}
+{"level":"info","message":"🚀 CodeForge Backend running on port 5000","timestamp":"2026-07-05 09:11:09"}
+{"level":"info","message":"📡 Environment: development","timestamp":"2026-07-05 09:11:09"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-05 09:11:10"}
